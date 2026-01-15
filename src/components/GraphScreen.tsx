@@ -89,7 +89,7 @@ export const GraphScreen = () => {
 
         if (rewarded) {
             setIsUnlocked(true);
-            setRemainingMinutes(60);
+            setRemainingMinutes(10);
         }
     };
 
@@ -230,7 +230,7 @@ export const GraphScreen = () => {
                         lineHeight: '1.6'
                     }}>
                         動画広告を視聴すると<br />
-                        <strong style={{ color: 'var(--color-accent)' }}>1時間</strong>分析機能を利用できます
+                        <strong style={{ color: 'var(--color-accent)' }}>10分間</strong>分析機能を利用できます
                     </p>
 
                     <button

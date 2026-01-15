@@ -263,7 +263,7 @@ export class AdMobService {
      * 分析ページを1時間ロック解除
      */
     static grantGraphUnlock(): void {
-        const unlockUntil = Date.now() + 60 * 60 * 1000; // 1時間後
+        const unlockUntil = Date.now() + 10 * 60 * 1000; // 10分後
         localStorage.setItem(GRAPH_UNLOCK_KEY, unlockUntil.toString());
         console.log('AdMob: Graph unlocked until', new Date(unlockUntil).toLocaleTimeString());
     }
